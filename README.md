@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=sIJvbeYAAAAJ">Google Scholar</a> ·
+  <a href="https://orcid.org/0009-0001-5966-9695">ORCID</a> ·
   <a href="https://www.linkedin.com/in/md-mohiuddin-maruf-84a31b266">LinkedIn</a> ·
   <a href="mailto:mdmohiudinmaruf@gmail.com">Email</a>
 </p>
