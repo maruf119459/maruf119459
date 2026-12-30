@@ -19,6 +19,7 @@ Mobile and underwater robotics · IoT systems · Embedded control · Computer vi
 | Paper | Venue | Status |
 |---|---|---|
 | [An IoT-based Smart Home Automation System: Enhancing Security, Energy Efficiency, and Remote Accessibility](https://doi.org/10.31893/multiscience.2026262) | Multidisciplinary Science Journal, 2026 | Published, first author |
+| [An Autonomous Arduino-Based Firefighting Robot for Laboratory Environments](https://doi.org/10.5120/ijca2025925488) | International Journal of Computer Applications, 2025 | Published, first author |
 | [LineCourier: A Semi-Autonomous Mobile Robot for Indoor Logistics](https://doi.org/10.1109/COMPAS67506.2025.11381788) | IEEE COMPAS 2025 | Published, second author |
 | [Cyberbullying Detection Using Natural Language Processing in Bangla Language](https://doi.org/10.1007/978-3-032-35173-9_16) | IJCACI 2025, Springer | Published, third author |
 | A Review of Firefighter Robots: Control Architectures, Mobility Mechanisms, and Application Domains | International Journal of Robotics and Control Systems | Accepted, first author |
